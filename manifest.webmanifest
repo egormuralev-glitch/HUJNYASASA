@@ -1,0 +1,9 @@
+{
+  "name": "Зимняя история",
+  "short_name": "Зимняя история",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071321",
+  "theme_color": "#09182b",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
